@@ -1,4 +1,4 @@
-# 🎄 Calendario dell'Avvento 2024
+# 🎄 Calendario dell'Avvento 2025
 
 Un calendario dell'avvento interattivo con **24 sfide quotidiane** per migliorarti prima di Natale!
 
